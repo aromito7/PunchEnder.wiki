@@ -38,28 +38,28 @@
 ### Create Pledge
 
 * When I'm logged in, I want to be able to back a project I'm interested in by creating a pledge.
-    * When I'm on the `/projects/:id/pledges` page:
+    * When I'm on the `/projects/:id/backings` page:
         * I can select from a list of detailed pledge options and their rewards or set a custom pledge amount.
             * So I can support a new product or service that I think will be beneficial to me.
 
 ### View Pledges
 
 * When I'm logged in, I want to easily view all the current pledges I have made.
-    * When I'm on the `/user/:id/pledges` page:
+    * When I'm on the `/user/:id/backings` page:
         * I can view a list of pledges that I've made.
             * So that I can check to see which pledges have been processed and pledges that are still waiting to be fulfilled.
 
 ### Update Pledges
 
 * When I'm logged in, I want to be able to easily edit the amount of a pledge that has still not been processed.
-    * When I'm on the `/pledges/:id/edit` page:
+    * When I'm on the `/backings/:id/edit` page:
         * I can select a different pledge option for a project or change the amount of a custom pledge.
             * So that I have the freedom to increase or decrease my support for a project as I deem fit.
 
 ### Remove Pledges
 
 * When I'm logged in, I want to be able to remove a pledge I've given that hasn't processed.
-    * When I'm on the `/pledges/:id/edit` page:
+    * When I'm on the `/backings/:id/edit` page:
         * I can easily click a button that removes my pledge from a project.
             * So that I can drop my support for a project I lose confidence in or if I can no longer afford to give a pledge.
 
