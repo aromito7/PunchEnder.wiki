@@ -59,7 +59,7 @@
 ### Remove Pledges
 
 * When I'm logged in, I want to be able to remove a pledge I've given that hasn't processed.
-    * When I'm on the `/project/:id/backing` page:
+    * When I'm on the `/project/:id/backings` page:
         * I can easily click a button that removes my pledge from a project.
             * So that I can drop my support for a project I lose confidence in or if I can no longer afford to give a pledge.
 
