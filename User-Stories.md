@@ -38,7 +38,7 @@
 ### Create Pledge
 
 * When I'm logged in, I want to be able to back a project I'm interested in by creating a pledge.
-    * When I'm on the `/project/:projectId/rewards/:rewardId` page:
+    * When I'm on the `/project/:projectId/rewards/:reward_id` page:
         * I can select from a list of detailed pledge options and their rewards or set a custom pledge amount.
             * So I can support a new product or service that I think will be beneficial to me.
 
