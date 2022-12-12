@@ -52,14 +52,14 @@
 ### Update Pledges
 
 * When I'm logged in, I want to be able to easily edit the amount of a pledge that has still not been processed.
-    * When I'm on the `/backings/:id/edit` page:
+    * When I'm on the `/project/:id/backings` page:
         * I can select a different pledge option for a project or change the amount of a custom pledge.
             * So that I have the freedom to increase or decrease my support for a project as I deem fit.
 
 ### Remove Pledges
 
 * When I'm logged in, I want to be able to remove a pledge I've given that hasn't processed.
-    * When I'm on the `/backings/:id/edit` page:
+    * When I'm on the `/project/:id/backing` page:
         * I can easily click a button that removes my pledge from a project.
             * So that I can drop my support for a project I lose confidence in or if I can no longer afford to give a pledge.
 
