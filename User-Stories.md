@@ -52,7 +52,7 @@
 ### Update Pledges
 
 * When I'm logged in, I want to be able to easily edit the amount of a pledge that has still not been processed.
-    * When I'm on the `/project/:projectId/rewards/:rewardId` page:
+    * When I'm on the `/project/:projectId/rewards/:rewardId/edit` page:
         * I can select a different pledge option for a project or change the amount of a custom pledge.
             * So that I have the freedom to increase or decrease my support for a project as I deem fit.
 
