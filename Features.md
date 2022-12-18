@@ -18,5 +18,3 @@
 * A user interested in backing a project can view all the different rewards for a project.
 # Search
 * A user can search for projects by name
-* A user can search for projects by owner
-* A user can filter their search results by a project's start date, deadline, amount pledged, or how many have backed a project. 
