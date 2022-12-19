@@ -5,3 +5,5 @@ All the features that the app provides to users.
 User stories that help highlight the functionality of the app from a user perspective. 
 ## [Database Diagram](https://github.com/aromito7/PunchEnder/wiki/Database-Diagram)
 This diagram shows the data and relationships for features in our Punchender app and database.
+## [Redux Store Shape](https://github.com/aromito7/PunchEnder/wiki/Database-Diagram)
+The design of our redux store.
